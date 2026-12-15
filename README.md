@@ -6,4 +6,11 @@ Early market-data experiments for algorithmic trading research.
 
 ## Setup
 
-Install `yfinance` and `pandas` in a Python environment and open the notebook with Jupyter. Network access is required. Data availability and provider conventions must be checked before analysis. Downloaded market data is not distributed in this repository.
+Create a Python environment, then install the dependencies and start Jupyter from this directory.
+
+```sh
+python -m pip install -r requirements.txt
+python -m notebook
+```
+
+Network access is required. If the provider returns no rows, the notebook raises an error before writing the CSV. Data availability and provider conventions must be checked before analysis. Downloaded market data is not distributed in this repository.
